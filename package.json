@@ -1,0 +1,14 @@
+{
+  "name": "helphive",
+  "version": "1.0.0",
+  "description": "HelpHive — Simple Local Service Booking",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && node server.js",
+    "client": "cd frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
